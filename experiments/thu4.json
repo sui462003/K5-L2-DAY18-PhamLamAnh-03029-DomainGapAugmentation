@@ -1,0 +1,21 @@
+{
+  "note": "Từ thu3, thêm augmentation nâng cao: đổi phong cách FDA theo ảnh thật và dán thêm xe, người cỡ nhỏ lên ảnh synth.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_v": 0.25
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_car": 3,
+    "paste_person": 2
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
