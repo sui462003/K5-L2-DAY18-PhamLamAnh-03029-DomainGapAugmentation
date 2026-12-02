@@ -1,7 +1,7 @@
 # Báo cáo Day 18
 
 Mã số: 03029
-Link fork GitHub: https://github.com/sui462003/K5-L2L3-Lab-Day18-PhamLamAnh-03029DomainGap-Augmentation
+Link fork GitHub: https://github.com/sui462003/K5-L2-DAY18-PhamLamAnh-03029-DomainGapAugmentation
 Nơi train và thiết bị (CPU/GPU): Google Colab (CPU)
 
 ## 1. Dữ liệu và rà nhãn
